@@ -1,4 +1,4 @@
-# Min1222Ag · Academic Homepage
+# Eunmin Kim · Academic Homepage
 
 A static GitHub Pages site for an AI security research profile.
 
