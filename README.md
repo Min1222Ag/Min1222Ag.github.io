@@ -16,7 +16,7 @@ A static GitHub Pages site for an AI security research profile.
   </ul>
   ```
 
-  Link the title to the DOI or publisher page when available. Add any public email, Google Scholar, or ORCID links to the profile links beside GitHub.
+  Link the title to the DOI or publisher page when available. Update the Google Scholar and email links in the profile header or add an ORCID link there.
 
 ## Preview and publish
 
