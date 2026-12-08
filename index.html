@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="대학원 연구자의 소개, 연구 관심사, 논문, 학력을 모은 학술 홈페이지입니다.">
+  <meta name="theme-color" content="#f9f8f3">
+  <title>연구자 이름 · Academic CV</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="print.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>연구자 이름</span>
+      </a>
+      <nav class="site-nav" aria-label="페이지 메뉴">
+        <a href="#about">소개</a>
+        <a href="#research">연구 관심사</a>
+        <a href="#publications">논문</a>
+        <a href="#experience">학력 및 경력</a>
+        <a class="nav-contact" href="#contact">연락처 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="shell hero" id="about" aria-labelledby="name">
+      <div>
+        <p class="eyebrow" lang="en">Academic CV</p>
+        <h1 id="name">연구자 이름</h1>
+        <p class="affiliation">○○대학교 <span aria-hidden="true">·</span> ○○학과 대학원생</p>
+        <p class="intro">안녕하세요. 대학원에서 데이터와 사람의 상호작용을 연구합니다. 복잡한 정보를 사람들이 쉽게 이해하고 활용할 수 있는 방법에 관심이 있습니다.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#publications">논문 보기 <span aria-hidden="true">↓</span></a>
+          <button class="button button-secondary" id="print-cv" type="button" hidden>인쇄 / PDF</button>
+        </div>
+        <p class="sample-note">이름, 소속, 연구 이력은 작성 예시입니다.</p>
+      </div>
+      <img class="hero-image" src="assets/research-notebook.webp" alt="" width="1200" height="800" fetchpriority="high">
+    </section>
+
+    <section class="research-band" id="research" aria-labelledby="research-title">
+      <div class="shell section">
+        <h2 id="research-title">연구 관심사</h2>
+        <ul class="research-grid">
+          <li class="research-card">
+            <span class="topic-icon topic-people" aria-hidden="true"></span>
+            <h3>인간–컴퓨터 상호작용</h3>
+            <p>사람들이 디지털 도구를 사용하는 방식을 관찰하고, 그 결과를 인터페이스 설계에 반영합니다.</p>
+          </li>
+          <li class="research-card">
+            <span class="topic-icon topic-data" aria-hidden="true"></span>
+            <h3>데이터 시각화</h3>
+            <p>복잡한 데이터에서 패턴을 찾고 결과를 해석하는 데 도움이 되는 시각적 표현을 연구합니다.</p>
+          </li>
+          <li class="research-card">
+            <span class="topic-icon topic-system" aria-hidden="true"></span>
+            <h3>인터랙티브 시스템</h3>
+            <p>사용자가 직접 데이터를 탐색하고 여러 가설을 비교할 수 있는 도구를 설계합니다.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="shell section" id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">논문</h2>
+      <ul class="record-list">
+        <li class="record">
+          <time class="record-date" datetime="2025">2025</time>
+          <article>
+            <h3>복잡한 데이터를 탐색하는 인터랙티브 시각화</h3>
+            <p class="record-meta">연구자 이름, 공동 저자 · 학회명</p>
+            <details>
+              <summary>초록</summary>
+              <p>사용자가 여러 변수의 관계를 비교할 수 있도록 필터와 시각적 표시를 연동하는 인터페이스를 제안합니다.</p>
+            </details>
+          </article>
+          <span class="record-type">학회 논문</span>
+        </li>
+        <li class="record">
+          <time class="record-date" datetime="2024">2024</time>
+          <article>
+            <h3>사용자 피드백을 반영한 데이터 탐색 인터페이스 설계</h3>
+            <p class="record-meta">연구자 이름, 공동 저자 · 학술지명</p>
+            <details>
+              <summary>초록</summary>
+              <p>탐색 작업에서 사용자가 겪는 어려움을 조사하고, 피드백을 바탕으로 결과 비교 기능과 화면 구성을 개선합니다.</p>
+            </details>
+          </article>
+          <span class="record-type">학술지 논문</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="shell section experience" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">학력 및 경력</h2>
+      <ul class="record-list">
+        <li class="record">
+          <span class="record-date"><time datetime="2024">2024</time>–현재</span>
+          <div>
+            <h3>○○대학교 · ○○학과 대학원 과정</h3>
+            <p class="record-meta">○○연구실</p>
+          </div>
+        </li>
+        <li class="record">
+          <span class="record-date"><time datetime="2020">2020</time>–<time datetime="2024">2024</time></span>
+          <div>
+            <h3>○○대학교 · ○○학과 학사</h3>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="shell contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <h2 id="contact-title">연락처</h2>
+          <p>연구 관련 문의나 협업 제안은 이메일로 보내주세요.</p>
+        </div>
+        <span class="email">name@example.com</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <span>연구자 이름</span>
+    <a href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
