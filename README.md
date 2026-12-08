@@ -1,16 +1,26 @@
-# 학술 홈페이지
+# Min1222Ag · Academic Homepage
 
-연구자 소개, 연구 관심사, 논문, 학력과 경력을 담는 GitHub Pages용 정적 사이트입니다.
+A static GitHub Pages site for an AI security research profile.
 
-## 내용 수정
+## Edit the profile
 
-- `index.html`에서 예시 이름, 소속, 소개, 연구 주제, 논문, 학력과 연락처를 실제 정보로 바꾸세요. 페이지 제목과 검색 결과 설명도 함께 수정할 수 있습니다.
-- 논문을 추가하려면 `publications` 섹션의 논문 항목을 복사해 제목, 연도, 저자, 학회 또는 학술지 정보를 입력하세요. 초록이 없는 경우 해당 `details` 요소를 지우고, DOI나 원문 주소가 있으면 제목에 링크를 추가할 수 있습니다.
-- 이메일을 공개하려면 `name@example.com`을 교체하세요. 클릭해서 메일 앱을 열도록 하려면 해당 `span`을 `<a class="email" href="mailto:본인주소">본인주소</a>`로 바꾸세요. 실제 정보를 채운 후 예시 안내 문구를 삭제하세요.
-- 대표 이미지는 `assets/research-notebook.webp`, 색상과 레이아웃은 `styles.css`에 있습니다. 화면의 **인쇄 / PDF** 버튼은 브라우저의 인쇄 대화상자를 엽니다.
+- Update the name, biography, research interests, and education in `index.html`. Update the page title and description in the document head when adding a real name or affiliation.
+- Replace the note in the **Publications** section with a list of actual papers. A citation can follow this structure:
 
-## 미리보기와 배포
+  ```html
+  <ul class="entry-list">
+    <li class="entry">
+      <h3>Paper title</h3>
+      <p>Author list. <i>Conference or journal</i>, year.</p>
+    </li>
+  </ul>
+  ```
 
-저장소 루트에서 `python3 -m http.server 8000 --bind 127.0.0.1`을 실행하고 브라우저에서 포트 8000을 여세요.
+  Link the title to the DOI or publisher page when available. Add any public email, Google Scholar, or ORCID links to the profile links beside GitHub.
+- **Print CV** opens the browser’s print dialog, which can also save a PDF.
 
-GitHub Pages를 사용하는 경우 저장소의 **Settings → Pages**에서 **Deploy from a branch**를 선택하고 브랜치를 `main`, 폴더를 `/ (root)`로 설정하면 됩니다.
+## Preview and publish
+
+Run `python3 -m http.server 8000 --bind 127.0.0.1` from the repository root to preview on port 8000.
+
+For GitHub Pages, use **Settings → Pages → Deploy from a branch** with `main` and `/ (root)`.
