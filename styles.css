@@ -26,7 +26,7 @@ a {
   text-underline-offset: 0.2em;
 }
 
-a:focus-visible, button:focus-visible {
+a:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
 }
@@ -123,18 +123,7 @@ h1 {
   font-weight: 600;
 }
 
-.profile-links button {
-  padding: 0;
-  border: 0;
-  background: transparent;
-  color: var(--accent);
-  font: inherit;
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-  cursor: pointer;
-}
-
-.profile-links a:hover, .profile-links button:hover { text-decoration-thickness: 2px; }
+.profile-links a:hover { text-decoration-thickness: 2px; }
 
 .section {
   display: grid;
@@ -182,17 +171,4 @@ h2 {
 @media (max-width: 38rem) {
   .shell { width: calc(100% - 2rem); }
   .section { grid-template-columns: minmax(0, 1fr); padding-block: 1.35rem; }
-}
-
-@media print {
-  @page { margin: 17mm; }
-
-  :root { --ink: #111; --muted: #333; --accent: #111; --line: #ccc; }
-  body { font-size: 10pt; }
-  .shell { width: 100%; }
-  .site-header, .site-footer, .skip-link, .profile-links button { display: none; }
-  .intro { padding-block: 0 1rem; }
-  h1 { font-size: 27pt; }
-  .section { padding-block: 0.75rem; break-inside: avoid; }
-  .entry-list { gap: 0.65rem; }
 }

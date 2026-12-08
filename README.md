@@ -17,7 +17,6 @@ A static GitHub Pages site for an AI security research profile.
   ```
 
   Link the title to the DOI or publisher page when available. Add any public email, Google Scholar, or ORCID links to the profile links beside GitHub.
-- **Print CV** opens the browser’s print dialog, which can also save a PDF.
 
 ## Preview and publish
 
